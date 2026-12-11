@@ -8,7 +8,7 @@ const requestIp = require("request-ip");
 const { isBanned } = require("./middleware/ipBlocker");
 const { logBlockedRequest } = require("./middleware/logger");
 
-dotenv.config();
+dotenv.config(); 
 
 const app = express();
 const port = process.env.PORT || 4000;
